@@ -10,7 +10,7 @@ A dark [Catppuccin Frappe](https://github.com/catppuccin/catppuccin) theme for [
 4. Paste:
 
 ```text
-https://listed.to/p/y3SJQstFfx
+https://listed.to/p/UUkKZTIFaL
 ```
 
 ## Repository Contents
