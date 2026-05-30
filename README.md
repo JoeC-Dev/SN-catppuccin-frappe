@@ -1,6 +1,6 @@
 # Catppuccin Frappe for Standard Notes
 
-A dark [Catppuccin Mocha](https://github.com/catppuccin/catppuccin) theme for [Standard Notes](https://standardnotes.com/).
+A dark [Catppuccin Frappe](https://github.com/catppuccin/catppuccin) theme for [Standard Notes](https://standardnotes.com/).
 
 ## Install in Standard Notes
 
@@ -18,13 +18,13 @@ https://listed.to/p/y3SJQstFfx
 - `main.css` — the theme stylesheet used by Standard Notes (`sn.main` in `package.json`).
 - `package.json` — extension metadata (name, version, repository).
 
-## Catppuccin Mocha Palette
+## Catppuccin Frappe Palette
 
 | Role | Hex |
 | --- | --- |
-| Base | `#1e1e2e` |
-| Text | `#cdd6f4` |
-| Mauve | `#cba6f7` |
-| Green | `#a6e3a1` |
-| Peach | `#fab387` |
-| Red | `#f38ba8` |
+| Base | `#303446` |
+| Text | `#c6d0f5` |
+| Mauve | `#ca9ee6` |
+| Green | `#a6d189` |
+| Peach | `#ef9f76` |
+| Red | `#e78284` |
